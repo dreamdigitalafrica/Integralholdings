@@ -9,6 +9,10 @@
       "destination": "/api/inquiries"
     },
     {
+      "source": "/updates/introducing-grandeur-homeownership-port-harcourt",
+      "destination": "/updates/introducing-grandeur-homeownership-port-harcourt/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
