@@ -3,6 +3,12 @@ import { readFile, mkdir, writeFile } from 'node:fs/promises';
 // Emit crawlable HTML while keeping the same React application and article URL.
 const origin = 'https://www.integralholdings.co';
 const articles = [{
+  slug: 'seasons-greetings-2026',
+  title: 'A Place at the Table — Season’s Greetings from Integral Holdings',
+  description: 'A Christmas thank you to our clients, partners and colleagues as we celebrate 2026 and look ahead to 2027.',
+  image: '/integral/christmas-2026.jpg',
+  imageAlt: 'Integral Holdings Christmas card with a red ribbon tree and star on a blue background.',
+}, {
   slug: 'introducing-grandeur-homeownership-port-harcourt',
   title: 'Introducing Grandeur: A New Chapter of Homeownership in Port Harcourt',
   description: 'Discover four-bedroom terrace duplexes in Alcon, Woji, Port Harcourt. Off-plan sales now open: ₦187 million outright, with instalment and shared-ownership options.',
