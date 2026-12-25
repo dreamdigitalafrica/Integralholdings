@@ -9,12 +9,12 @@
       "destination": "/api/inquiries"
     },
     {
-      "source": "/updates/seasons-greetings-2026",
-      "destination": "/updates/seasons-greetings-2026/index.html"
+      "source": "/updates/:slug",
+      "destination": "/api/article?slug=:slug"
     },
     {
-      "source": "/updates/introducing-grandeur-homeownership-port-harcourt",
-      "destination": "/updates/introducing-grandeur-homeownership-port-harcourt/index.html"
+      "source": "/article-cover/:slug",
+      "destination": "/api/article?slug=:slug&cover=1"
     },
     {
       "source": "/(.*)",
@@ -36,6 +36,9 @@
   "functions": {
     "api/inquiries.js": {
       "maxDuration": 60
+    },
+    "api/article.js": {
+      "includeFiles": "dist/index.html"
     }
   }
 }
